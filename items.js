@@ -1,0 +1,37 @@
+// Owen's closet. Fit comes from the handwritten tag in each photo.
+// cat: outer | layer | top | bottom | shoes | extra
+// form (formality): 1 = lounge/gym, 2 = casual, 3 = smart casual
+// warm: 1 light, 2 medium, 3 warm
+window.SEED_ITEMS = [
+  { id: '1452', name: 'Light-wash baggy jeans', cat: 'bottom', fit: 'Baggy', color: 'denim', hex: '#a7b4c3', form: 2, warm: 2 },
+  { id: '1453', name: 'Brown chinos', cat: 'bottom', fit: 'Regular', color: 'brown', hex: '#6f5644', form: 3, warm: 2 },
+  { id: '1454', name: 'Faded light jeans', cat: 'bottom', fit: 'Baggy', color: 'denim', hex: '#bcc4cd', form: 2, warm: 2 },
+  { id: '1455', name: 'Grey sweatpants', cat: 'bottom', fit: 'Regular', color: 'grey', hex: '#b9b7b4', form: 1, warm: 2 },
+  { id: '1456', name: 'Forest green crewneck', cat: 'layer', fit: 'Regular', color: 'green', hex: '#2f4a44', form: 2, warm: 2 },
+  { id: '1457', name: 'Stone pocket tee', cat: 'top', fit: 'Regular', color: 'tan', hex: '#cfc3b0', form: 2, warm: 1 },
+  { id: '1458', name: 'Cream pocket tee', cat: 'top', fit: 'Tight', color: 'cream', hex: '#ebe7dd', form: 2, warm: 1 },
+  { id: '1459', name: 'Charcoal tee', cat: 'top', fit: 'Regular', color: 'charcoal', hex: '#4e4b50', form: 2, warm: 1 },
+  { id: '1460', name: 'Navy Nike sweatpants', cat: 'bottom', fit: 'Baggy', color: 'navy', hex: '#2c3350', form: 1, warm: 2 },
+  { id: '1461', name: 'Washed grey pants', cat: 'bottom', fit: 'Baggy', color: 'grey', hex: '#7d7b72', form: 2, warm: 2 },
+  { id: '1462', name: 'Grey jeans', cat: 'bottom', fit: 'Regular', color: 'grey', hex: '#6f6f70', form: 2, warm: 2 },
+  { id: '1463', name: 'Pine rugby sweatshirt', cat: 'layer', fit: 'Baggy', color: 'green', hex: '#2f5a4f', form: 2, warm: 2 },
+  { id: '1464', name: 'Navy quarter-zip', cat: 'layer', fit: 'Regular', color: 'navy', hex: '#2b2d4f', form: 3, warm: 2 },
+  { id: '1465', name: 'Black crewneck sweater', cat: 'layer', fit: 'Regular', color: 'black', hex: '#1f2027', form: 3, warm: 2 },
+  { id: '1466', name: 'Northwestern crewneck', cat: 'layer', fit: 'Baggy', color: 'grey', hex: '#c9c8c6', form: 1, warm: 2, graphic: true },
+  { id: '1467', name: 'Yosemite graphic tee', cat: 'top', fit: 'Regular', color: 'tan', hex: '#a9a191', form: 1, warm: 1, graphic: true },
+  { id: '1468', name: 'Washed black pocket tee', cat: 'top', fit: 'Regular', color: 'black', hex: '#2a2830', form: 2, warm: 1 },
+  { id: '1469', name: 'Olive patch tee', cat: 'top', fit: 'Tight', color: 'olive', hex: '#5d6558', form: 1, warm: 1, graphic: true },
+  { id: '1470', name: 'Cream bear graphic tee', cat: 'top', fit: 'Regular', color: 'cream', hex: '#e6dccb', form: 1, warm: 1, graphic: true },
+  { id: '1471', name: 'Taupe tee', cat: 'top', fit: 'Tight', color: 'tan', hex: '#bdb4a6', form: 2, warm: 1 },
+  { id: '1472', name: 'Cream crewneck', cat: 'layer', fit: 'Baggy', color: 'cream', hex: '#e4dccd', form: 2, warm: 2 },
+  { id: '1473', name: 'Green gym club tee', cat: 'top', fit: 'Tight', color: 'green', hex: '#3e4c3f', form: 1, warm: 1, graphic: true },
+  { id: '1474', name: 'Black quilted jacket', cat: 'outer', fit: 'Regular', color: 'black', hex: '#23262f', form: 2, warm: 2 },
+  { id: '1475', name: 'Black leather belt', cat: 'extra', fit: 'Regular', color: 'black', hex: '#111111', form: 3, warm: 1 },
+  { id: '1476', name: 'Brown duck boots', cat: 'shoes', fit: 'Regular', color: 'brown', hex: '#3b2a22', form: 2, warm: 3, boot: true },
+  { id: '1477', name: 'Grey Nike Air Max', cat: 'shoes', fit: 'Regular', color: 'grey', hex: '#9a9692', form: 1, warm: 1 },
+  { id: '1478', name: 'Taupe Nike Huaraches', cat: 'shoes', fit: 'Regular', color: 'tan', hex: '#a98b75', form: 1, warm: 1 },
+  { id: '1479', name: 'White crew socks', cat: 'extra', fit: 'Regular', color: 'white', hex: '#ebe3d8', form: 1, warm: 1 },
+  { id: '1480', name: 'Black boxy tee', cat: 'top', fit: 'Baggy', color: 'black', hex: '#24242c', form: 2, warm: 1 },
+  { id: '1481', name: 'Slate Carhartt beanie', cat: 'extra', fit: 'Regular', color: 'slate', hex: '#7e98a1', form: 1, warm: 3, beanie: true },
+  { id: '1482', name: 'Mocha zip hoodie', cat: 'layer', fit: 'Baggy', color: 'brown', hex: '#6c6070', form: 1, warm: 2 },
+].map(it => ({ ...it, img: `img/${it.id}.webp`, photo: `IMG_${it.id}.HEIC` }));
