@@ -34,4 +34,5 @@ window.SEED_ITEMS = [
   { id: '1480', name: 'Black boxy tee', cat: 'top', fit: 'Baggy', color: 'black', hex: '#24242c', form: 2, warm: 1 },
   { id: '1481', name: 'Slate Carhartt beanie', cat: 'extra', fit: 'Regular', color: 'slate', hex: '#7e98a1', form: 1, warm: 3, beanie: true },
   { id: '1482', name: 'Mocha zip hoodie', cat: 'layer', fit: 'Baggy', color: 'brown', hex: '#6c6070', form: 1, warm: 2 },
+  { id: '1502', name: 'Charcoal washed crewneck', cat: 'layer', fit: 'Regular', color: 'charcoal', hex: '#45434a', form: 2, warm: 2 },
 ].map(it => ({ ...it, img: `img/${it.id}.webp`, photo: `IMG_${it.id}.HEIC` }));
